@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edoardo De Vito</title>
+<meta name="claude:search" content="Personal one-page website of a corporate finance graduate targeting private equity: centred dark navy hero with Roman arches in transparency, glass header, fixed right-side section dots, numbered sections for about, experience, valuation project, thesis, education timeline, skills and activities, contact. Times New Roman throughout, English/Italian switch.">
+<meta name="description" content="Edoardo De Vito – MSc Corporate Finance (LUISS, 110/110 cum laude), restructuring experience at KPMG Advisory. Financial analysis, M&A and financial modelling.">
+<style>
+:root{color-scheme:light;--night:#0f1f33;--night2:#17304a;--ink:#16222e;--paper:#f8f7f3;--white:#fffefb;--muted:#5d6872;--mdark:#aebdcc;--line:#dddcd6;--ldark:#2f4760;--acc:#3f73a8;--acc2:#9fc2e6;--serif:"Times New Roman",Times,serif}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 var(--serif);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0}
+p{margin:0 0 12px}
+a{color:inherit}
+button{font-family:var(--serif)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{width:min(calc(100% - 48px),1140px);margin-inline:auto}
+.kicker{display:flex;align-items:center;gap:12px;font-size:.74rem;text-transform:uppercase;letter-spacing:.22em;font-weight:700;color:var(--acc)}
+.kicker::before,.kicker::after{content:"";width:24px;height:1px;background:currentColor}
+
+/* header – full-width liquid glass */
+nav.top{position:fixed;top:0;left:0;right:0;z-index:40;background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.05));backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);border-bottom:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 6px 24px rgba(8,18,32,.12);transition:background .4s,border-color .4s,box-shadow .4s}
+.nav-in{min-height:58px;display:flex;align-items:center;gap:18px}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:1.3rem;margin-right:auto;white-space:nowrap;color:var(--paper)}
+.mark span{display:grid;place-items:center;width:30px;height:30px;font-size:11px;letter-spacing:.06em;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3)}
+.ncontact{display:inline-flex;align-items:center;min-height:36px;padding:0 18px;text-decoration:none;font-size:1rem;font-weight:700;letter-spacing:.02em;color:var(--paper);border:1px solid rgba(255,255,255,.45);transition:background .3s,color .3s}
+.ncontact:hover{background:var(--paper);color:var(--night)}
+.lang{display:flex;align-items:center;gap:8px;margin-left:10px;color:rgba(255,255,255,.55)}
+.lang button{background:none;border:0;min-height:32px;padding:0 2px;font-size:1rem;letter-spacing:.04em;color:rgba(255,255,255,.6);cursor:pointer;border-bottom:2px solid transparent}
+.lang button[aria-pressed=true]{color:var(--paper);font-weight:700;border-bottom-color:currentColor}
+nav.top.light{background:linear-gradient(180deg,rgba(255,255,255,.78),rgba(255,255,255,.55));border-bottom-color:rgba(15,31,51,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 6px 24px rgba(8,18,32,.06)}
+nav.top.light .mark,nav.top.light .ncontact{color:var(--ink)}
+nav.top.light .mark span{background:var(--night);color:var(--paper);border-color:var(--night)}
+nav.top.light .ncontact{border-color:var(--night)}nav.top.light .ncontact:hover{background:var(--night);color:var(--paper)}
+nav.top.light .lang{color:var(--muted)}nav.top.light .lang button{color:var(--muted)}nav.top.light .lang button[aria-pressed=true]{color:var(--ink)}
+
+/* hero – centred */
+.hero{background:var(--night);color:var(--paper);position:relative;overflow:hidden;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center}
+.hero-bg{position:absolute;inset:0;background:url("hero-bg.svg") center bottom/cover no-repeat;opacity:.16;transform:scale(1.04);animation:bgin 2.4s cubic-bezier(.22,1,.36,1) forwards;pointer-events:none}
+@keyframes bgin{from{opacity:0;transform:scale(1.1)}to{opacity:.16;transform:scale(1.04)}}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(15,31,51,.55) 0%,rgba(15,31,51,.2) 55%,transparent 80%),linear-gradient(0deg,var(--night) 0%,transparent 30%);pointer-events:none}
+.hero-in{position:relative;z-index:1;padding:110px 0 110px;display:flex;flex-direction:column;align-items:center}
+.hero .kicker{color:var(--acc2)}
+.hname{font-size:clamp(3rem,7vw,5.2rem);line-height:1.02;letter-spacing:-.01em;margin:24px 0 20px}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}
+.ln span{display:block;transform:translateY(105%);animation:up 1.1s cubic-bezier(.22,1,.36,1) forwards}
+.ln:nth-child(2) span{animation-delay:.12s}
+@keyframes up{to{transform:none}}
+.lead{font-size:clamp(1rem,1.8vw,1.18rem);letter-spacing:.06em;color:var(--acc2);margin:0 0 38px}
+.hlinks{display:flex;flex-wrap:wrap;justify-content:center;gap:28px}
+.hlinks a{text-decoration:none;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--paper);padding-bottom:5px;background:linear-gradient(currentColor,currentColor) center bottom/100% 1px no-repeat;transition:background-size .4s cubic-bezier(.22,1,.36,1),color .3s}
+.hlinks a:hover{color:var(--acc2);background-size:40% 1px}
+.scroll{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--mdark);z-index:1}
+.scroll i{width:1px;height:38px;background:linear-gradient(var(--mdark),transparent);animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* right rail */
+.rail{position:fixed;right:28px;top:50%;transform:translateY(-50%);z-index:30;display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.rail a{display:flex;align-items:center;gap:14px;padding:8px 0;text-decoration:none;font-size:.62rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:transparent;transition:color .3s}
+.rail i{position:relative;width:7px;height:7px;border-radius:50%;background:var(--muted);opacity:.55;transition:all .35s cubic-bezier(.22,1,.36,1)}
+.rail i::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:1px solid var(--acc);opacity:0;transform:scale(.4);transition:all .35s}
+.rail:hover a{color:var(--muted)}.rail a:hover,.rail a.on{color:var(--ink)}
+.rail a.on i{width:10px;height:10px;opacity:1;background:var(--acc)}.rail a.on i::after{opacity:.5;transform:scale(1)}
+.rail.dark:hover a{color:var(--mdark)}.rail.dark a.on{color:var(--paper)}.rail.dark i{background:var(--mdark)}.rail.dark a.on i{background:var(--acc2)}.rail.dark a.on i::after{border-color:var(--acc2)}
+@media(max-width:1100px){.rail{display:none}}
+
+/* sections */
+section{padding:96px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--white)}
+.sh{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"n n" "t r";align-items:end;column-gap:28px;margin-bottom:48px}
+.sh .num{grid-area:n;font-size:.76rem;letter-spacing:.2em;color:var(--acc);margin-bottom:4px}
+.sh h2{grid-area:t;font-size:clamp(2.2rem,4.6vw,3.5rem);line-height:.95;letter-spacing:-.01em;white-space:nowrap;will-change:transform}
+.sh .rule{grid-area:r;height:1px;background:var(--line);margin-bottom:.6rem;transform-origin:left;transform:scaleX(0);transition:transform 1.4s cubic-bezier(.22,1,.36,1) .2s}
+.sh.in .rule{transform:scaleX(1)}
+.sub{font-size:1.4rem;line-height:1.3;margin:-20px 0 40px;color:var(--ink);white-space:nowrap}
+@media(max-width:760px){.sub{white-space:normal}}
+@media(max-width:640px){.sh{grid-template-columns:1fr;grid-template-areas:"n" "t" "r"}.sh h2{white-space:normal}.sh .rule{margin:12px 0 0}section{padding:72px 0}}
+.small{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.intro{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:56px;align-items:start}
+.intro p{font-size:1.1rem}
+.note{border-left:2px solid var(--acc);padding:4px 0 4px 24px}
+.note .small{display:block;margin-bottom:8px}
+.note h3{font-size:1.4rem;line-height:1.25;margin-bottom:12px}
+.note.plain{border-left:0;padding:0}.note.plain .small{color:var(--acc)}.note.plain p{color:var(--ink);font-size:1.08rem}
+.note p{color:var(--muted);font-size:1.02rem}
+@media(max-width:820px){.intro{grid-template-columns:1fr;gap:28px}}
+.divider{display:flex;align-items:center;gap:16px;margin:52px 0 24px}
+.divider::after{content:"";flex:1;height:1px;background:var(--line)}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.pillar{background:var(--paper);padding:28px 26px 30px}
+section.alt .pillar{background:var(--white)}
+.pillar small{font-size:.7rem;letter-spacing:.18em;font-weight:700;color:var(--acc)}
+.pillar h3{font-size:1.35rem;line-height:1.2;margin:12px 0}
+.pillar p{color:var(--muted);font-size:.96rem;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tags span{font-size:.8rem;letter-spacing:.03em;border:1px solid var(--line);padding:3px 10px;color:var(--muted);background:var(--white)}
+.feat{background:var(--night);color:var(--paper);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);margin-bottom:24px}
+.feat-body{padding:44px 44px 40px}
+.tag{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--acc2);margin-bottom:16px}
+.feat h3{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.12;margin-bottom:18px}
+.feat h3 em{color:var(--mdark)}
+.feat p,.feat ul{color:#d7e0e8}
+.feat ul{margin:18px 0 0;padding-left:18px}.feat li{margin:7px 0}
+.feat .ctr{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);margin-top:22px;padding-top:16px;border-top:1px solid var(--ldark)}
+.steps{background:var(--night2);padding:40px 32px;display:flex;flex-direction:column;gap:8px;justify-content:center}
+.mini{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mdark);margin-bottom:6px}
+.step{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--ldark);padding:12px 16px}
+.step i{font-style:normal;font-size:.78rem;color:var(--acc2);font-weight:700;padding-top:3px}
+.step b{display:block;font-weight:700}.step span{font-size:.88rem;color:var(--mdark)}
+.arrow{text-align:center;color:var(--acc2);line-height:1}
+@media(max-width:860px){.feat{grid-template-columns:1fr}.feat-body{padding:32px 24px}.steps{padding:28px 24px}}
+.thesis{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0;border:1px solid var(--line);background:var(--white);margin-bottom:24px}
+.thesis .tb{padding:40px 40px 36px}
+.thesis h3{font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.15;margin-bottom:16px}
+.thesis p{color:var(--muted)}
+.thesis .find{background:var(--paper);border-left:1px solid var(--line);padding:40px 32px}
+.find ol{list-style:none;padding:0;margin:14px 0 0;counter-reset:f}
+.find li{counter-increment:f;position:relative;padding:0 0 16px 38px;margin-bottom:16px;border-bottom:1px solid var(--line);font-size:.98rem}
+.find li:last-child{border-bottom:0;margin-bottom:0}
+.find li::before{content:"0" counter(f);position:absolute;left:0;top:2px;font-size:.78rem;font-weight:700;color:var(--acc)}
+.find b{display:block;font-weight:700}
+@media(max-width:860px){.thesis{grid-template-columns:1fr}.thesis .tb{padding:30px 24px}.thesis .find{border-left:0;border-top:1px solid var(--line);padding:28px 24px}}
+.case{background:var(--white);border:1px solid var(--line);padding:34px 34px 30px;transition:transform .35s,box-shadow .35s}
+.case:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,31,51,.08)}
+.case h3{font-size:1.55rem;line-height:1.15;margin-bottom:14px}
+.case p{color:var(--muted)}
+.hl{border-top:1px solid var(--line);padding-top:14px;margin-top:18px}
+.hl .small{display:block;color:var(--acc);margin-bottom:6px}
+.hl p{color:var(--ink);margin:0}
+.meta{font-size:.82rem;color:var(--muted);margin-top:16px;letter-spacing:.03em}
+.edu{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;padding:34px 0;border-bottom:1px solid var(--line)}
+.row .yr{font-size:.95rem;color:var(--muted);line-height:1.5}
+.row .yr small{display:block;font-size:.82rem;opacity:.75}
+.row h3{font-size:1.6rem;line-height:1.2;margin-bottom:4px}
+.row .det{color:var(--acc);margin-bottom:14px}
+.row p{color:var(--muted);margin-bottom:10px}
+.row p b{color:var(--ink);font-weight:400}
+@media(max-width:760px){.row{grid-template-columns:1fr;gap:6px}}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.act{background:var(--paper);padding:30px 30px 28px}
+section.alt .act{background:var(--white)}
+.act small{font-size:.7rem;letter-spacing:.18em;font-weight:700;color:var(--acc);text-transform:uppercase}
+.act h3{font-size:1.4rem;line-height:1.2;margin:10px 0 10px}
+.act p{color:var(--muted);font-size:.98rem}
+.act .gain{color:var(--ink);font-style:italic;margin:0}
+.act ul{list-style:none;padding:0;margin:0;color:var(--muted);font-size:.98rem}
+.act li{padding:6px 0;border-bottom:1px solid var(--line)}.act li:last-child{border-bottom:0}
+.act li b{color:var(--ink);font-weight:400}
+.contact{background:var(--night);color:var(--paper);border:0}
+.contact .sh .num{color:var(--acc2)}.contact .sh .rule{background:var(--ldark)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:56px;align-items:start}
+.cgrid p{color:#d7e0e8;font-size:1.1rem}
+.clinks a{display:flex;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--ldark);text-decoration:none;font-size:1.25rem}
+.clinks a:hover{color:var(--acc2)}
+@media(max-width:820px){.cgrid{grid-template-columns:1fr;gap:24px}}
+footer{background:var(--night);color:var(--mdark);font-size:.82rem;padding:0 0 32px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
+.rv.in{opacity:1;transform:none}
+.hero .rv{animation:fin 1s cubic-bezier(.22,1,.36,1) forwards}
+.hero .d1{animation-delay:.35s}.hero .d2{animation-delay:.5s}
+@keyframes fin{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.ln span{opacity:1!important;transform:none!important}.hero-bg{opacity:.16}}
+body.it .en,body:not(.it) .it{display:none!important}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Main navigation"><div class="wrap nav-in">
+<a class="mark" href="#top"><span aria-hidden="true">EDV</span>Edoardo De Vito</a>
+<a class="ncontact" href="#contact"><span class="en">Contact</span><span class="it">Contatti</span></a>
+<div class="lang" role="group" aria-label="Language"><button id="bEn" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button id="bIt" aria-pressed="false">IT</button></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="hero-bg" aria-hidden="true"></div>
+<div class="wrap hero-in">
+<div class="kicker rv"><span class="en">Rome · Italy</span><span class="it">Roma · Italia</span></div>
+<h1 class="hname"><span class="ln"><span>Edoardo</span></span><span class="ln"><span>De Vito</span></span></h1>
+<p class="lead rv d1">Financial Analysis · M&amp;A · Financial Modelling</p>
+<div class="hlinks rv d2">
+<a href="Edoardo_De_Vito_CV_EN.pdf" target="_blank" rel="noopener noreferrer">CV English ↓</a>
+<a href="Edoardo_De_Vito_CV_IT.pdf" target="_blank" rel="noopener noreferrer">CV Italiano ↓</a>
+<a href="https://www.linkedin.com/in/edoardodevito/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+</div>
+</div>
+<a class="scroll" href="#about" aria-label="Scroll"><span>Scroll</span><i></i></a>
+</header>
+
+<nav class="rail" aria-label="Sections">
+<a href="#top" data-s="top">Home<i></i></a>
+<a href="#about" data-s="about"><span class="en">About</span><span class="it">Profilo</span><i></i></a>
+<a href="#experience" data-s="experience"><span class="en">Experience</span><span class="it">Esperienza</span><i></i></a>
+<a href="#projects" data-s="projects"><span class="en">Projects</span><span class="it">Progetti</span><i></i></a>
+<a href="#education" data-s="education"><span class="en">Education</span><span class="it">Formazione</span><i></i></a>
+<a href="#skills" data-s="skills"><span class="en">Skills</span><span class="it">Competenze</span><i></i></a>
+<a href="#contact" data-s="contact"><span class="en">Contact</span><span class="it">Contatti</span><i></i></a>
+</nav>
+
+<main>
+<section id="about"><div class="wrap">
+<div class="sh rv"><span class="num">01</span><h2 data-px><span class="en">About</span><span class="it">Profilo</span></h2><div class="rule"></div></div>
+<div class="intro rv">
+<div>
+<div class="note plain">
+<span class="small"><span class="en">Profile</span><span class="it">Profilo</span></span>
+<p class="en">I hold an <strong>MSc in Corporate Finance from LUISS Guido Carli</strong> (110/110 cum laude, GPA 29.6/30), with 30 cum laude in M&amp;A, Advanced Corporate Finance and Business Valuation, after a BSc in Economics &amp; Management at LUISS (110/110 cum laude) and an Erasmus semester in Madrid.</p>
+<p class="it">Ho una <strong>laurea magistrale in Corporate Finance alla LUISS Guido Carli</strong> (110/110 e lode, media 29,6/30), con 30 e lode in M&amp;A, Advanced Corporate Finance e Business Valuation, dopo la triennale in Economia e Management alla LUISS (110/110 e lode) e un semestre Erasmus a Madrid.</p>
+<p class="en">At <strong>KPMG Advisory, in Deal Advisory – Restructuring</strong>, I worked on companies in financial distress, reading their accounts and tracking their plans against actual results. In a corporate finance project sponsored by <strong>Rothschild &amp; Co</strong> I was responsible for the valuation part, and I built the full financial plan of an early-stage AI project.</p>
+<p class="it">In <strong>KPMG Advisory, Deal Advisory – Restructuring</strong>, ho lavorato su società in tensione finanziaria, leggendone i bilanci e confrontando i piani con i risultati effettivi. In un progetto di corporate finance sponsorizzato da <strong>Rothschild &amp; Co</strong> mi sono occupato della parte di valutazione, e ho costruito l'intero piano finanziario di un progetto AI in fase iniziale.</p>
+<p class="en">I now want to put this toolkit, valuation, financial analysis and planning, to work where it matters most to me: <strong>investing in companies and helping them grow</strong>.</p>
+<p class="it">Ora voglio mettere questi strumenti, valutazione, analisi finanziaria e pianificazione, al servizio di ciò che mi interessa di più: <strong>investire nelle aziende e aiutarle a crescere</strong>.</p>
+</div>
+<div class="note plain" style="margin-top:40px">
+<span class="small"><span class="en">Interests</span><span class="it">Interessi</span></span>
+<p class="en">Sport has been a constant in my life: fourteen years of swimming and water polo, many of them as captain. Outside work I love travelling, cinema, modern art and history, which I find is the best way to understand why places, people and markets work the way they do. I also follow deals and market trends closely and I'm curious about how AI is changing the way companies work.</p>
+<p class="it">Lo sport è stato una costante della mia vita: quattordici anni di nuoto e pallanuoto, molti da capitano. Fuori dal lavoro amo viaggiare, il cinema, l'arte moderna e la storia, che per me è il modo migliore per capire perché luoghi, persone e mercati funzionano come funzionano. Seguo anche da vicino deal e trend di mercato e mi incuriosisce come l'AI sta cambiando il lavoro delle aziende.</p>
+</div>
+</div>
+<aside class="note">
+<span class="small"><span class="en">What I'm looking for</span><span class="it">Cosa cerco</span></span>
+<h3><span class="en">A role in Private Equity, close to the companies.</span><span class="it">Un ruolo nel Private Equity, vicino alle aziende.</span></h3>
+<p class="en">What draws me to private equity is the full life of an investment. Studying a business before entering its capital, understanding where value can be created, and then working alongside management to make it happen.</p>
+<p class="it">Del private equity mi attira la vita intera di un investimento. Studiare un'azienda prima di entrare nel suo capitale, capire dove si può creare valore e poi lavorare al fianco del management per realizzarlo.</p>
+<p class="en">I'm interested in the part that comes after the deal: turning a value creation plan into concrete actions, monitoring results against the plan, supporting growth and add-on acquisitions, and following the company through to the exit.</p>
+<p class="it">Mi interessa la parte che viene dopo il closing: tradurre un piano di creazione di valore in azioni concrete, monitorare i risultati rispetto al piano, sostenere crescita e acquisizioni e accompagnare l'azienda fino all'exit.</p>
+<p class="en">I'm looking for a team where I can learn the whole investment cycle on the job, take responsibility early and become a reliable added value. I'm also open to corporate finance roles with the same closeness to the business.</p>
+<p class="it">Cerco un team in cui imparare sul campo l'intero ciclo dell'investimento, prendermi responsabilità presto ed essere un valore aggiunto affidabile. Sono aperto anche a ruoli di corporate finance con la stessa vicinanza al business.</p>
+</aside>
+</div>
+</div></section>
+
+<section id="experience" class="alt"><div class="wrap">
+<div class="sh rv"><span class="num">02</span><h2 data-px><span class="en">Experience</span><span class="it">Esperienza</span></h2><div class="rule"></div></div>
+<p class="sub rv"><span class="en">Deal Advisory – Restructuring at KPMG Advisory.</span><span class="it">Deal Advisory – Restructuring in KPMG Advisory.</span></p>
+<div class="intro rv">
+<div>
+<p class="small" style="margin-bottom:14px">KPMG Advisory · <span class="en">Rome · Mar – Jun 2026</span><span class="it">Roma · mar – giu 2026</span></p>
+<p class="en">I joined the restructuring team working on <strong>companies in financial distress and corporate reorganisations across different sectors</strong>. My work supported the analysis and monitoring behind turnaround processes: understanding where a company stands, whether its plan is holding, and what the numbers really say.</p>
+<p class="it">Sono entrato nel team di restructuring che lavora su <strong>società in tensione finanziaria e riorganizzazioni aziendali di diversi settori</strong>. Il mio lavoro supportava l'analisi e il monitoraggio dietro i processi di risanamento: capire dove si trova un'azienda, se il suo piano sta reggendo e cosa dicono davvero i numeri.</p>
+</div>
+<aside class="note">
+<span class="small"><span class="en">What I took from it</span><span class="it">Cosa mi ha lasciato</span></span>
+<h3><span class="en">Seeing companies under pressure.</span><span class="it">Vedere le aziende sotto pressione.</span></h3>
+<p class="en">Restructuring shows how plans, cash and management decisions connect when there is little margin for error. It is the side of companies I want to keep working on, as an investor.</p>
+<p class="it">Il restructuring mostra come piani, cassa e decisioni del management si collegano quando c'è poco margine di errore. È il lato delle aziende su cui voglio continuare a lavorare, da investitore.</p>
+</aside>
+</div>
+<div class="divider small rv"><span class="en">Areas of work</span><span class="it">Ambiti di lavoro</span></div>
+<div class="pillars rv">
+<article class="pillar"><small>ANALYSIS</small><h3><span class="en">Financial statement<br>analysis</span><span class="it">Analisi<br>di bilancio</span></h3><p class="en">Reclassification of statutory financial statements into analytical formats to read profitability, debt and cash generation.</p><p class="it">Riclassifica dei bilanci civilistici in formati di analisi per leggere redditività, debito e generazione di cassa.</p></article>
+<article class="pillar"><small>MONITORING</small><h3><span class="en">Plan vs<br>actual</span><span class="it">Piano vs<br>consuntivo</span></h3><p class="en">Tracking restructuring and business plans against actual results and flagging deviations.</p><p class="it">Confronto tra piani di risanamento o business plan e risultati effettivi, segnalando gli scostamenti.</p></article>
+<article class="pillar"><small>INFORMATION</small><h3><span class="en">Data &amp;<br>documentation</span><span class="it">Dati e<br>documentazione</span></h3><p class="en">Collection, review and organisation of documents and data received from clients.</p><p class="it">Raccolta, verifica e organizzazione di documenti e dati ricevuti dai clienti.</p></article>
+<article class="pillar"><small>REPORTING</small><h3><span class="en">Charts &amp;<br>presentations</span><span class="it">Grafici e<br>presentazioni</span></h3><p class="en">Charts, visual summaries and presentation materials on the analyses performed.</p><p class="it">Grafici, sintesi visive e materiali di presentazione delle analisi svolte.</p></article>
+</div>
+<div class="tags rv"><span>Restructuring</span><span>Financial Analysis</span><span>Financial Reporting</span><span>Excel</span><span>PowerPoint</span></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="sh rv"><span class="num">03</span><h2 data-px><span class="en">Projects</span><span class="it">Progetti</span></h2><div class="rule"></div></div>
+<p class="sub rv"><span class="en">Valuation, capital markets and planning.</span><span class="it">Valutazione, mercati dei capitali e pianificazione.</span></p>
+
+<article class="feat rv">
+<div class="feat-body">
+<div class="tag">01 / <span class="en">M&amp;A business game · LUISS × Rothschild &amp; Co · Mar – May 2025</span><span class="it">Business game M&amp;A · LUISS × Rothschild &amp; Co · mar – mag 2025</span></div>
+<h3><span class="en">Sell-side valuation <em>— PaperCraft case.</em></span><span class="it">Valutazione sell-side <em>— caso PaperCraft.</em></span></h3>
+<p class="en">An M&amp;A business case run by Rothschild &amp; Co for the LUISS MSc in Corporate Finance. Teams acted as financial advisor to the family shareholders of PaperCraft, an Italian specialty paper and premium labels manufacturer, on the sale of a 70% stake, and pitched their work in English to Rothschild &amp; Co bankers, with live Q&amp;A.</p>
+<p class="it">Business case di M&amp;A organizzato da Rothschild &amp; Co per la magistrale in Corporate Finance della LUISS. I gruppi agivano da advisor finanziario della famiglia azionista di PaperCraft, produttore italiano di carte speciali ed etichette premium, per la vendita del 70% del capitale, e presentavano il lavoro in inglese ai banker di Rothschild &amp; Co, con Q&amp;A dal vivo.</p>
+<div class="ctr"><span class="en">My contribution · Valuation</span><span class="it">Il mio contributo · Valutazione</span></div>
+<ul class="en">
+<li><strong>DCF</strong> on the 5-year business plan, with terminal value and a <strong>sensitivity analysis on WACC and long-term growth</strong>.</li>
+<li><strong>WACC</strong> built from a peer set: unlevered and relevered betas, target capital structure, cost of debt.</li>
+<li><strong>Trading multiples</strong> (EV/EBITDA, EV/EBIT) on listed comparables and <strong>precedent transactions</strong> as market cross-checks.</li>
+<li>Triangulation into a <strong>valuation range</strong> as of 31 December 2024, and coordination of the team's recovery after an error on the multiples.</li>
+</ul>
+<ul class="it">
+<li><strong>DCF</strong> sul business plan a 5 anni, con terminal value e <strong>sensitivity su WACC e crescita di lungo periodo</strong>.</li>
+<li><strong>WACC</strong> costruito da un panel di peer: beta unlevered e relevered, struttura del capitale target, costo del debito.</li>
+<li><strong>Multipli di mercato</strong> (EV/EBITDA, EV/EBIT) su società comparabili quotate e <strong>transazioni precedenti</strong> come verifica.</li>
+<li>Sintesi in un <strong>range di valutazione</strong> al 31 dicembre 2024 e coordinamento del recupero del gruppo dopo un errore sui multipli.</li>
+</ul>
+</div>
+<div class="steps" role="img" aria-label="Valuation workflow: business plan, WACC, DCF and sensitivity, multiples and precedents, valuation range">
+<div class="mini"><span class="en">Valuation workflow · Illustrative</span><span class="it">Flusso di valutazione · Illustrativo</span></div>
+<div class="step"><i>01</i><div><b><span class="en">5-year business plan</span><span class="it">Business plan a 5 anni</span></b><span><span class="en">Product mix · APAC expansion · Capex · NWC</span><span class="it">Mix di prodotto · Espansione APAC · Capex · CCN</span></span></div></div>
+<div class="arrow">↓</div>
+<div class="step"><i>02</i><div><b>WACC</b><span><span class="en">Peer betas · Capital structure · Cost of debt</span><span class="it">Beta dei peer · Struttura del capitale · Costo del debito</span></span></div></div>
+<div class="arrow">↓</div>
+<div class="step"><i>03</i><div><b><span class="en">DCF &amp; sensitivity</span><span class="it">DCF e sensitivity</span></b><span><span class="en">Terminal value · WACC / g grid</span><span class="it">Terminal value · Griglia WACC / g</span></span></div></div>
+<div class="arrow">↓</div>
+<div class="step"><i>04</i><div><b><span class="en">Multiples</span><span class="it">Multipli</span></b><span><span class="en">Trading comps · Precedent transactions</span><span class="it">Comparables quotati · Transazioni precedenti</span></span></div></div>
+<div class="arrow">↓</div>
+<div class="step"><i>05</i><div><b><span class="en">Valuation range</span><span class="it">Range di valutazione</span></b><span><span class="en">Enterprise value · Equity value</span><span class="it">Enterprise value · Equity value</span></span></div></div>
+</div>
+</article>
+
+<article class="thesis rv">
+<div class="tb">
+<div class="tag" style="color:var(--acc)">02 / <span class="en">MSc thesis · Chair of M&amp;A and Investment Banking · 2026</span><span class="it">Tesi magistrale · Cattedra di M&amp;A and Investment Banking · 2026</span></div>
+<h3>European vs American IPOs: Valuation, Deal Structures and Performance Comparison (2018–2022)</h3>
+<p class="en">Do the structural differences between the U.S. IPO market (deep, centralised, NYSE and Nasdaq) and the European ecosystem (fragmented venues and investor bases) lead to different IPO outcomes? I answered with a <strong>matched-pair analysis</strong>: for each year from 2018 to 2022, one U.S. and one European IPO in the same TRBC industry, screened in <strong>LSEG</strong> for traditional IPOs with €0.2–1.5bn gross proceeds (SPACs excluded).</p>
+<p class="it">Le differenze strutturali tra il mercato IPO statunitense (profondo, centralizzato su NYSE e Nasdaq) e quello europeo (frammentato tra borse e investitori diversi) portano a risultati diversi? Ho risposto con un'<strong>analisi a coppie</strong>: per ogni anno dal 2018 al 2022, una IPO americana e una europea dello stesso settore TRBC, selezionate su <strong>LSEG</strong> tra IPO tradizionali con raccolta lorda tra 0,2 e 1,5 miliardi di euro (SPAC escluse).</p>
+<p class="en">For each pair I compared <strong>deal structure</strong> (primary vs secondary shares, greenshoe, lock-up), <strong>first-day returns</strong> as a measure of underpricing, and <strong>6- and 12-month sector benchmark-adjusted returns</strong>, testing the differences with t-tests.</p>
+<p class="it">Per ogni coppia ho confrontato la <strong>struttura dell'operazione</strong> (azioni primarie e secondarie, greenshoe, lock-up), i <strong>rendimenti del primo giorno</strong> come misura dell'underpricing e i <strong>rendimenti a 6 e 12 mesi aggiustati per il benchmark di settore</strong>, verificando le differenze con t-test.</p>
+</div>
+<div class="find">
+<span class="small"><span class="en">Key findings</span><span class="it">Risultati principali</span></span>
+<ol class="en">
+<li><b>Deal structure</b>U.S. IPOs are mainly primary, used to raise growth capital; European IPOs mix primary and secondary shares, often giving liquidity to existing shareholders.</li>
+<li><b>Short term</b>U.S. IPOs show higher and more dispersed first-day returns, consistent with stronger underpricing.</li>
+<li><b>Medium term</b>The gap fades at 6 months and European IPOs prove more resilient at 12 months: performance increasingly depends on company fundamentals and macro conditions.</li>
+</ol>
+<ol class="it">
+<li><b>Struttura</b>Le IPO americane sono soprattutto primarie, per raccogliere capitale per la crescita; quelle europee mescolano azioni primarie e secondarie, spesso per dare liquidità ai soci esistenti.</li>
+<li><b>Breve periodo</b>Le IPO americane mostrano rendimenti del primo giorno più alti e più dispersi, coerenti con un underpricing più forte.</li>
+<li><b>Medio periodo</b>Il divario si riduce a 6 mesi e a 12 mesi le IPO europee risultano più resilienti: la performance dipende sempre più dai fondamentali e dal contesto macro.</li>
+</ol>
+</div>
+</article>
+
+<article class="thesis rv">
+<div class="tb">
+<div class="tag" style="color:var(--acc)">03 / <span class="en">AI startup project · 2026</span><span class="it">Progetto startup AI · 2026</span></div>
+<h3><span class="en">Financial plan for a B2B AI software project</span><span class="it">Piano finanziario di un progetto software AI B2B</span></h3>
+<p class="en">An early-stage project, developed together with a software engineer, for an AI tool sold to Italian SMEs on a licence basis. He led the technical side; we built the website together. <strong>I built the entire financial plan</strong>, from the assumptions to the valuation and the funding need.</p>
+<p class="it">Un progetto in fase iniziale, sviluppato insieme a un software engineer, per uno strumento AI venduto in licenza alle PMI italiane. Lui ha curato la parte tecnica; il sito l'abbiamo realizzato insieme. <strong>Ho costruito l'intero piano finanziario</strong>, dalle ipotesi alla valutazione e al fabbisogno finanziario.</p>
+<p class="en">The model runs on three scenarios (worst, base, best) linked to a single assumptions sheet, with every input sourced or documented, from ISTAT company data to SaaS churn benchmarks.</p>
+<p class="it">Il modello gira su tre scenari (worst, base, best) collegati a un unico foglio di ipotesi, con ogni input documentato o basato su fonti, dai dati ISTAT sulle imprese ai benchmark di churn del SaaS.</p>
+</div>
+<div class="find">
+<span class="small"><span class="en">What the model covers</span><span class="it">Cosa copre il modello</span></span>
+<ol class="en">
+<li><b>Revenue engine</b>Customer acquisition by company size, licences per customer, set-up and subscription revenues, renewals and churn.</li>
+<li><b>Cost &amp; infrastructure</b>AI usage costs calibrated per customer, and cloud capacity sized month by month on peak users, together with team and overheads.</li>
+<li><b>Financials &amp; valuation</b>5-year P&amp;L, cash flow and monthly working capital; pre-money valuation with the VC method and two DCFs (exit multiple and Gordon growth); funding need and dilution.</li>
+</ol>
+<ol class="it">
+<li><b>Ricavi</b>Acquisizione clienti per dimensione d'impresa, licenze per cliente, ricavi di setup e abbonamento, rinnovi e churn.</li>
+<li><b>Costi e infrastruttura</b>Costi di utilizzo dell'AI calibrati per cliente e capacità cloud dimensionata mese per mese sui picchi di utenti, insieme a team e costi generali.</li>
+<li><b>Bilanci e valutazione</b>Conto economico e flussi di cassa a 5 anni, capitale circolante mensile; valutazione pre-money con metodo VC e due DCF (multiplo d'uscita e Gordon); fabbisogno finanziario e diluizione.</li>
+</ol>
+</div>
+</article>
+</div></section>
+
+<section id="education" class="alt"><div class="wrap">
+<div class="sh rv"><span class="num">04</span><h2 data-px><span class="en">Education</span><span class="it">Formazione</span></h2><div class="rule"></div></div>
+<div class="edu rv">
+<div class="row"><div class="yr">2024 – 2026<small><span class="en">Rome, Italy</span><span class="it">Roma, Italia</span></small></div><div>
+<h3>LUISS Guido Carli – <span class="en">Rome</span><span class="it">Roma</span></h3>
+<p class="det">MSc Corporate Finance · 110/110 cum laude · GPA 29.6/30</p>
+<p class="en"><b>30 cum laude</b> in M&amp;A, Advanced Corporate Finance and Business Valuation. Programme taught in English.</p>
+<p class="it"><b>30 e lode</b> in M&amp;A, Advanced Corporate Finance e Business Valuation. Corso in inglese.</p>
+<p class="en">Thesis: <em>European vs American IPOs: Valuation, Deal Structures and Performance Comparison (2018–2022)</em>, Chair of M&amp;A and Investment Banking.</p>
+<p class="it">Tesi: <em>European vs American IPOs: Valuation, Deal Structures and Performance Comparison (2018–2022)</em>, cattedra di M&amp;A and Investment Banking.</p>
+</div></div>
+<div class="row"><div class="yr">Sep 2023 – Jan 2024<small><span class="en">Madrid, Spain</span><span class="it">Madrid, Spagna</span></small></div><div>
+<h3>Universidad Francisco de Vitoria – Madrid</h3>
+<p class="det">Erasmus+ <span class="en">exchange</span><span class="it">semestre di scambio</span></p>
+<p class="en">Corporate Finance (30/30), Business Organization (30 cum laude), Economics (30 cum laude).</p>
+<p class="it">Corporate Finance (30/30), Business Organization (30 e lode), Economics (30 e lode).</p>
+<p class="en">University certificate in <b>Spanish as a Foreign Language</b> (60-hour course, grade 8.2/10).</p>
+<p class="it">Certificato universitario di <b>Spagnolo come lingua straniera</b> (corso da 60 ore, voto 8,2/10).</p>
+</div></div>
+<div class="row"><div class="yr">2021 – 2024<small><span class="en">Rome, Italy</span><span class="it">Roma, Italia</span></small></div><div>
+<h3>LUISS Guido Carli – <span class="en">Rome</span><span class="it">Roma</span></h3>
+<p class="det"><span class="en">BSc Economics &amp; Management · 110/110 cum laude</span><span class="it">Laurea triennale in Economia e Management · 110/110 e lode</span></p>
+<p class="en"><b>30 cum laude</b> in Financial Mathematics and in Accounting &amp; Financial Statements; 30/30 in Macroeconomics.</p>
+<p class="it"><b>30 e lode</b> in Matematica finanziaria e in Contabilità e bilancio; 30/30 in Macroeconomia.</p>
+</div></div>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="sh rv"><span class="num">05</span><h2 data-px><span class="en">Skills &amp; Activities</span><span class="it">Competenze e attività</span></h2><div class="rule"></div></div>
+<p class="sub rv"><span class="en">What I do beyond my studies, and what it taught me.</span><span class="it">Cosa faccio oltre lo studio, e cosa mi ha insegnato.</span></p>
+<div class="acts rv">
+<article class="act"><small><span class="en">Swimming &amp; water polo · 2008 – 2022</span><span class="it">Nuoto e pallanuoto · 2008 – 2022</span></small><h3><span class="en">Team captain</span><span class="it">Capitano della squadra</span></h3>
+<p class="en">Fourteen years of competitive sport, training and competing week after week and leading the team in and out of the pool.</p>
+<p class="it">Quattordici anni di sport agonistico, tra allenamenti e gare ogni settimana, guidando la squadra in acqua e fuori.</p>
+<p class="gain en">Discipline, resilience under pressure, leadership.</p><p class="gain it">Disciplina, resilienza sotto pressione, leadership.</p></article>
+<article class="act"><small>LUISS Finance Club · <span class="en">since 2024</span><span class="it">dal 2024</span></small><h3><span class="en">Events &amp; company visits</span><span class="it">Eventi e visite aziendali</span></h3>
+<p class="en">Co-organised events and company visits for students, such as the visit to Ferrari.</p>
+<p class="it">Co-organizzatore di eventi e visite aziendali per gli studenti, come la visita in Ferrari.</p>
+<p class="gain en">Initiative, organisation, teamwork.</p><p class="gain it">Iniziativa, organizzazione, lavoro di squadra.</p></article>
+<article class="act"><small><span class="en">Volunteering</span><span class="it">Volontariato</span></small><h3>Caritas · Tutoring</h3>
+<p class="en">Caritas meals initiative with Villa Flaminia high school (2017–2021). Volunteer Tutoring for students since 2024.</p>
+<p class="it">Iniziativa Caritas dei pasti con il liceo Villa Flaminia (2017–2021). Tutoring volontario per ragazzi dal 2024.</p>
+<p class="gain en">Responsibility, empathy, clear communication.</p><p class="gain it">Responsabilità, empatia, comunicazione chiara.</p></article>
+<article class="act"><small><span class="en">AI certifications · 2026</span><span class="it">Certificazioni AI · 2026</span></small><h3><span class="en">Applied generative AI</span><span class="it">AI generativa applicata</span></h3>
+<ul>
+<li><b>Prompt Engineering for ChatGPT</b> · Vanderbilt University</li>
+<li><b>AI Agent Skills for Leaders</b> · Vanderbilt University</li>
+<li><b>Build Anything with AI — No Code Required</b> · Vanderbilt University</li>
+<li><b>Build Apps with AI — From Idea to Working Product</b> · Vanderbilt University</li>
+<li><b>Claude 101</b> · Anthropic Academy</li>
+</ul></article>
+<article class="act"><small><span class="en">Technical skills</span><span class="it">Competenze tecniche</span></small><h3><span class="en">Tools &amp; software</span><span class="it">Strumenti e software</span></h3>
+<ul class="en"><li><b>Microsoft Office (Excel, PowerPoint, Word)</b></li><li><b>Bloomberg</b> · Basic</li><li><b>LSEG Workspace</b> · Basic</li><li><b>Generative AI (Claude, ChatGPT)</b> · Intermediate</li><li><b>AI-built apps &amp; websites</b> · Intermediate</li><li><b>Python</b> · Basic</li></ul>
+<ul class="it"><li><b>Pacchetto Office (Excel, PowerPoint, Word)</b></li><li><b>Bloomberg</b> · Base</li><li><b>LSEG Workspace</b> · Base</li><li><b>AI generativa (Claude, ChatGPT)</b> · Intermedio</li><li><b>App e siti web con l'AI</b> · Intermedio</li><li><b>Python</b> · Base</li></ul></article>
+<article class="act"><small><span class="en">Languages</span><span class="it">Lingue</span></small><h3><span class="en">Three languages</span><span class="it">Tre lingue</span></h3>
+<ul class="en"><li><b>Italian</b> · Native</li><li><b>English</b> · Fluent (C1)</li><li><b>Spanish</b> · Intermediate (B1)</li></ul>
+<ul class="it"><li><b>Italiano</b> · Madrelingua</li><li><b>Inglese</b> · Fluente (C1)</li><li><b>Spagnolo</b> · Intermedio (B1)</li></ul></article>
+</div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<div class="sh rv"><span class="num">06</span><h2 data-px><span class="en">Contact</span><span class="it">Contatti</span></h2><div class="rule"></div></div>
+<div class="cgrid rv">
+<p class="en">Open to conversations with professionals in private equity, corporate finance and financial planning. I'm always glad to hear how others built their path and to discuss opportunities.</p>
+<p class="it">Aperto a conversazioni con professionisti di private equity, corporate finance e financial planning. Mi fa sempre piacere sapere come altri hanno costruito il loro percorso e parlare di opportunità.</p>
+<div class="clinks"><a href="mailto:edoardo.edv@gmail.com"><span>edoardo.edv@gmail.com</span><span>↗</span></a><a href="https://www.linkedin.com/in/edoardodevito/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span>↗</span></a><a href="Edoardo_De_Vito_CV_EN.pdf" target="_blank" rel="noopener noreferrer"><span>CV · English (PDF)</span><span>↓</span></a><a href="Edoardo_De_Vito_CV_IT.pdf" target="_blank" rel="noopener noreferrer"><span>CV · Italiano (PDF)</span><span>↓</span></a></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Edoardo De Vito</div></footer>
+<script>
+{const bEn=document.getElementById('bEn'),bIt=document.getElementById('bIt');
+const set=l=>{document.body.classList.toggle('it',l==='it');document.documentElement.lang=l;bEn.setAttribute('aria-pressed',l==='en');bIt.setAttribute('aria-pressed',l==='it');try{localStorage.setItem('lang',l)}catch(e){}};
+bEn.onclick=()=>set('en');bIt.onclick=()=>set('it');
+let s='en';try{s=localStorage.getItem('lang')||'en'}catch(e){}set(s);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('main .rv').forEach(el=>io.observe(el));
+const rail=document.querySelector('.rail'),links=[...rail.querySelectorAll('a')],secs=links.map(a=>document.getElementById(a.dataset.s));
+const nav=document.querySelector('nav.top'),hero=document.getElementById('top'),con=document.getElementById('contact');
+const pxs=[...document.querySelectorAll('[data-px]')],rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const onS=()=>{const y=innerHeight*.45;let cur=secs[0];for(const x of secs){if(x&&x.getBoundingClientRect().top<=y)cur=x}
+links.forEach(a=>a.classList.toggle('on',a.dataset.s===cur.id));rail.classList.toggle('dark',cur.id==='top'||cur.id==='contact');
+const hb=hero.getBoundingClientRect().bottom,cb=con.getBoundingClientRect();nav.classList.toggle('light',!(hb>30||(cb.top<30&&cb.bottom>30)));
+if(!rm)pxs.forEach(el=>{const r=el.getBoundingClientRect();const p=(r.top-innerHeight)/(innerHeight+r.height);el.style.transform='translateX('+(p*40).toFixed(1)+'px)'})};
+addEventListener('scroll',onS,{passive:true});onS();}
+</script>
+</body>
+</html>
